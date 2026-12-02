@@ -1,0 +1,34 @@
+# PolaritySteal config
+# Effects use Minecraft keys. Level +N gives the first N effects of "positive".
+# Level -N gives the first N effects of "negative". Order = unlock order.
+
+# true  = every death costs the victim 1 point (fall, lava, mobs, etc.)
+# false = only deaths caused by another player cost a point
+lose-point-on-any-death: true
+
+# Effect strength: 0 = level I
+effect-amplifier: 0
+
+positive:
+  - speed
+  - strength
+  - resistance
+  - regeneration
+  - haste
+  - jump_boost
+  - fire_resistance
+  - night_vision
+  - water_breathing
+  - health_boost
+
+negative:
+  - slowness
+  - weakness
+  - mining_fatigue
+  - hunger
+  - unluck
+  - nausea
+  - darkness
+  - blindness
+  - poison
+  - wither
